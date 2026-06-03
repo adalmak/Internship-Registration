@@ -1,0 +1,6 @@
+{
+  "name": "Internship Registration Manager",
+  "description": "ระบบลงทะเบียนนักศึกษาฝึกงานแยกตามฐานกิจกรรมและรุ่นฝึกงาน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
